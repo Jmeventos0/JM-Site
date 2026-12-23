@@ -55,33 +55,6 @@
         .hero-glow-2 {
             background: radial-gradient(circle, rgba(0, 143, 149, 0.22) 0%, transparent 70%);
         }
-                    }
-                }
-            }
-        }
-    </script>
-
-    <style>
-        body {
-            background-color: #070709;
-            color: #f3f4f6;
-            font-family: 'Inter', sans-serif;
-            overflow-x: hidden;
-        }
-
-        /* Textura halftone sutil e contínua */
-        .bg-halftone {
-            background-image: radial-gradient(rgba(0, 212, 255, 0.08) 1px, transparent 1px);
-            background-size: 24px 24px;
-        }
-
-        .hero-glow-1 {
-            background: radial-gradient(circle, rgba(0, 212, 255, 0.16) 0%, transparent 70%);
-        }
-
-        .hero-glow-2 {
-            background: radial-gradient(circle, rgba(0, 143, 149, 0.18) 0%, transparent 70%);
-        }
 
         /* Slideshow do Hero */
         .hero-slide {
@@ -285,128 +258,6 @@
                         </div>
                         <h3 class="text-xl font-bold text-jm-navy mb-2">Estruturas &amp; Painel de LED</h3>
                         <p class="text-sm text-slate-600 leading-relaxed">Box truss em alumínio, montagem de palcos e painéis de LED de alta resolução.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ========================================
-             4. NOSSOS EQUIPAMENTOS (ABAS INTERATIVAS)
-        ========================================= -->
-        <section id="equipamentos" class="relative py-24 bg-jm-light">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 reveal">
-                    <div>
-                        <span class="text-jm-teal text-xs font-bold uppercase tracking-widest">Estrutura Própria</span>
-                        <h2 class="text-3xl sm:text-4xl font-extrabold text-jm-navy mt-2 uppercase tracking-tight">
-                            Equipamentos para o seu evento
-                        </h2>
-                    </div>
-                    <p class="text-slate-600 max-w-sm text-sm leading-relaxed">
-                        Cada linha pode ser locada sozinha ou combinada com as outras no mesmo orçamento.
-                    </p>
-                </div>
-
-                <!-- Abas de seleção -->
-                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-x-6 gap-y-4 mb-12 reveal" id="equip-tabs">
-                    <button type="button" class="equip-tab text-left pt-3 border-t-2 border-jm-teal text-jm-navy font-bold text-sm transition-colors" data-equip="caixa">
-                        Caixa de som
-                    </button>
-                    <button type="button" class="equip-tab text-left pt-3 border-t-2 border-slate-300 text-slate-500 hover:text-jm-navy font-medium text-sm transition-colors" data-equip="iluminacao">
-                        Iluminação cênica
-                    </button>
-                    <button type="button" class="equip-tab text-left pt-3 border-t-2 border-slate-300 text-slate-500 hover:text-jm-navy font-medium text-sm transition-colors" data-equip="mesas">
-                        Mesas e controle
-                    </button>
-                    <button type="button" class="equip-tab text-left pt-3 border-t-2 border-slate-300 text-slate-500 hover:text-jm-navy font-medium text-sm transition-colors" data-equip="trelica">
-                        Estruturas e treliças
-                    </button>
-                    <button type="button" class="equip-tab text-left pt-3 border-t-2 border-slate-300 text-slate-500 hover:text-jm-navy font-medium text-sm transition-colors" data-equip="led">
-                        Painel de LED
-                    </button>
-                </div>
-
-                <!-- Painel de exibição do equipamento selecionado -->
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center reveal">
-                    <!-- Imagem menor à esquerda -->
-                    <div class="lg:col-span-5">
-                        <div class="rounded-2xl overflow-hidden bg-white h-64 sm:h-72 lg:h-80 shadow-xl shadow-slate-200/70 border border-slate-200">
-                            <img id="equip-img"
-                                 src="caixa.jpg"
-                                 alt="Caixa de som"
-                                 onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src=this.src.replace(/\.jpg$/i,'.jpeg');}"
-                                 class="w-full h-full object-cover transition-opacity duration-300">
-                        </div>
-                    </div>
-
-                    <!-- Informações e especificações à direita -->
-                    <div class="lg:col-span-7">
-                        <h3 id="equip-title" class="text-2xl sm:text-3xl font-extrabold text-jm-navy uppercase tracking-tight mb-3">
-                            Caixa de som
-                        </h3>
-                        <p id="equip-desc" class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
-                            Sistemas de sonorização profissional com caixas ativas, subwoofers e retorno de palco para som limpo e potente em qualquer ambiente.
-                        </p>
-
-                        <!-- Linhas de especificações -->
-                        <div id="equip-specs" class="divide-y divide-slate-200 border-t border-b border-slate-200 mb-7">
-                            <div class="py-3 grid grid-cols-3 gap-4 items-center">
-                                <span class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Uso</span>
-                                <span class="col-span-2 text-sm text-jm-navy font-semibold">Casamentos, shows, DJs e palestras</span>
-                            </div>
-                            <div class="py-3 grid grid-cols-3 gap-4 items-center">
-                                <span class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Cobertura</span>
-                                <span class="col-span-2 text-sm text-jm-navy font-semibold">Ambientes internos e áreas abertas</span>
-                            </div>
-                            <div class="py-3 grid grid-cols-3 gap-4 items-center">
-                                <span class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Operação</span>
-                                <span class="col-span-2 text-sm text-jm-navy font-semibold">Montagem e regulagem pela equipe JM</span>
-                            </div>
-                        </div>
-
-                        <a id="equip-cta"
-                           href="https://wa.me/5548996738794?text=Ol%C3%A1!%20Gostaria%20de%20or%C3%A7ar%20caixa%20de%20som%20para%20o%20meu%20evento."
-                           target="_blank" rel="noopener noreferrer"
-                           class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-jm-teal text-white hover:brightness-110 font-semibold text-sm transition-all shadow-md shadow-jm-teal/20">
-                            <span id="equip-cta-text">Orçar caixa de som</span>
-                            <span aria-hidden="true">&rarr;</span>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ========================================
-             5. COMO TRABALHAMOS (4 PASSOS)
-        ========================================= -->
-        <section id="como-trabalhamos" class="relative py-24 bg-white bg-halftone">
-            <div class="absolute inset-0 bg-gradient-to-b from-white via-transparent to-white pointer-events-none"></div>
-            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="text-center max-w-2xl mx-auto mb-16 reveal">
-                    <span class="text-jm-teal text-xs font-bold uppercase tracking-widest">Processo Simples</span>
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-jm-navy mt-2 mb-4">Como Trabalhamos</h2>
-                </div>
-
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                    <div class="p-6 rounded-2xl bg-jm-light border border-slate-200/80 shadow-sm reveal">
-                        <span class="text-3xl font-black text-jm-teal/40">01</span>
-                        <h3 class="text-lg font-bold text-jm-navy mt-2 mb-2">Contato &amp; Briefing</h3>
-                        <p class="text-sm text-slate-600">Entendemos o tipo, local e quantidade de convidados do seu evento.</p>
-                    </div>
-                    <div class="p-6 rounded-2xl bg-jm-light border border-slate-200/80 shadow-sm reveal">
-                        <span class="text-3xl font-black text-jm-teal/40">02</span>
-                        <h3 class="text-lg font-bold text-jm-navy mt-2 mb-2">Orçamento Sob Medida</h3>
-                        <p class="text-sm text-slate-600">Montamos a proposta técnica ideal para o seu objetivo e espaço.</p>
-                    </div>
-                    <div class="p-6 rounded-2xl bg-jm-light border border-slate-200/80 shadow-sm reveal">
-                        <span class="text-3xl font-black text-jm-teal/40">03</span>
-                        <h3 class="text-lg font-bold text-jm-navy mt-2 mb-2">Montagem Pontual</h3>
-                        <p class="text-sm text-slate-600">Chegamos com antecedência para instalação limpa, segura e testes de som e luz.</p>
-                    </div>
-                    <div class="p-6 rounded-2xl bg-jm-light border border-slate-200/80 shadow-sm reveal">
-                        <span class="text-3xl font-black text-jm-teal/40">04</span>
-                        <h3 class="text-lg font-bold text-jm-navy mt-2 mb-2">Operação Técnica</h3>
-                        <p class="text-sm text-slate-600">Acompanhamento completo durante todo o evento do início ao fim.</p>
                     </div>
                 </div>
             </div>
@@ -1131,11 +982,11 @@
                 if (!data) return;
 
                 equipTabs.forEach(t => {
-                    t.classList.remove('border-jm-teal', 'text-jm-navy', 'font-bold');
-                    t.classList.add('border-slate-300', 'text-slate-500', 'font-medium');
+                    t.classList.remove('border-jm-cyan', 'text-white', 'font-bold');
+                    t.classList.add('border-white/15', 'text-gray-400', 'font-medium');
                 });
-                tab.classList.add('border-jm-teal', 'text-jm-navy', 'font-bold');
-                tab.classList.remove('border-slate-300', 'text-slate-500', 'font-medium');
+                tab.classList.add('border-jm-cyan', 'text-white', 'font-bold');
+                tab.classList.remove('border-white/15', 'text-gray-400', 'font-medium');
 
                 equipImg.style.opacity = '0.25';
                 setTimeout(() => {
@@ -1149,8 +1000,8 @@
                 equipDesc.textContent = data.desc;
                 equipSpecs.innerHTML = data.specs.map(([label, value]) => `
                     <div class="py-3 grid grid-cols-3 gap-4 items-center">
-                        <span class="text-xs uppercase tracking-wider text-slate-500 font-semibold">${label}</span>
-                        <span class="col-span-2 text-sm text-jm-navy font-semibold">${value}</span>
+                        <span class="text-xs uppercase tracking-wider text-gray-500 font-semibold">${label}</span>
+                        <span class="col-span-2 text-sm text-white font-semibold">${value}</span>
                     </div>
                 `).join('');
                 equipCtaText.textContent = data.cta;
