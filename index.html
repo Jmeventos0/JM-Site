@@ -25,7 +25,36 @@
                             card: '#0f1218',
                             cyan: '#00d4ff',
                             teal: '#008f95',
+                            light: '#f4f9fb',
+                            navy: '#0b1922',
                         }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #ffffff;
+            color: #0f172a;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Textura halftone sutil e contínua */
+        .bg-halftone {
+            background-image: radial-gradient(rgba(0, 143, 149, 0.14) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+
+        .hero-glow-1 {
+            background: radial-gradient(circle, rgba(0, 212, 255, 0.18) 0%, transparent 70%);
+        }
+
+        .hero-glow-2 {
+            background: radial-gradient(circle, rgba(0, 143, 149, 0.22) 0%, transparent 70%);
+        }
                     }
                 }
             }
@@ -67,15 +96,16 @@
         }
 
         .hero-slide.active {
-            opacity: 0.38;
+            opacity: 0.78;
             transform: scale(1);
         }
 
         /* Navbar translúcida */
         .navbar-glass {
-            background: rgba(7, 7, 9, 0.82);
+            background: rgba(255, 255, 255, 0.92);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(0, 143, 149, 0.12);
         }
 
         /* Animação suave ao rolar */
@@ -96,7 +126,7 @@
         }
     </style>
 </head>
-<body class="bg-jm-bg text-gray-100 antialiased">
+<body class="bg-white text-slate-900 antialiased">
 
     <!-- ========================================
          1. NAVBAR FIXA
@@ -107,34 +137,34 @@
                 <!-- Logo JM Eventos -->
                 <a href="#inicio" class="flex items-center gap-2 focus:outline-none" aria-label="JM Eventos">
                     <svg class="h-14 sm:h-16 w-auto" viewBox="0 0 180 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <text x="4" y="46" font-family="Inter, sans-serif" font-weight="900" font-size="48" fill="#00d4ff">J</text>
+                        <text x="4" y="46" font-family="Inter, sans-serif" font-weight="900" font-size="48" fill="#00a8cc">J</text>
                         <text x="34" y="46" font-family="Inter, sans-serif" font-weight="900" font-size="48" fill="#008f95">M</text>
-                        <rect x="4" y="34" width="84" height="16" rx="2" fill="#070709" fill-opacity="0.9"/>
-                        <text x="46" y="46" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="11" letter-spacing="4" fill="#FFFFFF">EVENTOS</text>
+                        <rect x="4" y="34" width="84" height="16" rx="2" fill="#ffffff" fill-opacity="0.95"/>
+                        <text x="46" y="46" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="11" letter-spacing="4" fill="#0b1922">EVENTOS</text>
                     </svg>
                 </a>
 
                 <!-- Links Desktop -->
-                <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-gray-300">
-                    <a href="#inicio" class="hover:text-jm-cyan transition-colors">Início</a>
-                    <a href="#servicos" class="hover:text-jm-cyan transition-colors">Serviços</a>
-                    <a href="#equipamentos" class="hover:text-jm-cyan transition-colors">Equipamentos</a>
-                    <a href="#galeria" class="hover:text-jm-cyan transition-colors">Galeria</a>
-                    <a href="#experiencia" class="hover:text-jm-cyan transition-colors">Experiência</a>
-                    <a href="#contato" class="hover:text-jm-cyan transition-colors">Contato</a>
+                <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-700">
+                    <a href="#inicio" class="hover:text-jm-teal transition-colors">Início</a>
+                    <a href="#servicos" class="hover:text-jm-teal transition-colors">Serviços</a>
+                    <a href="#equipamentos" class="hover:text-jm-teal transition-colors">Equipamentos</a>
+                    <a href="#galeria" class="hover:text-jm-teal transition-colors">Galeria</a>
+                    <a href="#experiencia" class="hover:text-jm-teal transition-colors">Experiência</a>
+                    <a href="#contato" class="hover:text-jm-teal transition-colors">Contato</a>
                 </nav>
 
                 <!-- CTA Desktop -->
                 <div class="hidden md:flex items-center">
                     <a href="https://wa.me/5548996738794?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20com%20a%20JM%20Eventos."
                        target="_blank" rel="noopener noreferrer"
-                       class="px-5 py-2.5 rounded-full bg-jm-cyan text-jm-bg font-bold text-sm hover:brightness-110 transition-all shadow-lg shadow-jm-cyan/20">
+                       class="px-5 py-2.5 rounded-full bg-jm-teal text-white font-bold text-sm hover:brightness-110 transition-all shadow-lg shadow-jm-teal/25">
                         Orçamento
                     </a>
                 </div>
 
                 <!-- Botão Menu Mobile -->
-                <button id="mobile-menu-btn" type="button" class="md:hidden p-2 rounded-lg text-gray-300 hover:text-white focus:outline-none" aria-label="Abrir menu">
+                <button id="mobile-menu-btn" type="button" class="md:hidden p-2 rounded-lg text-slate-700 hover:text-jm-teal focus:outline-none" aria-label="Abrir menu">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
                     </svg>
@@ -143,13 +173,13 @@
         </div>
 
         <!-- Menu Mobile -->
-        <div id="mobile-menu" class="hidden md:hidden bg-jm-bg/95 backdrop-blur-lg px-4 pt-2 pb-6 space-y-3">
-            <a href="#inicio" class="mobile-link block py-2 text-gray-200 hover:text-jm-cyan">Início</a>
-            <a href="#servicos" class="mobile-link block py-2 text-gray-200 hover:text-jm-cyan">Serviços</a>
-            <a href="#equipamentos" class="mobile-link block py-2 text-gray-200 hover:text-jm-cyan">Equipamentos</a>
-            <a href="#galeria" class="mobile-link block py-2 text-gray-200 hover:text-jm-cyan">Galeria</a>
-            <a href="#experiencia" class="mobile-link block py-2 text-gray-200 hover:text-jm-cyan">Experiência</a>
-            <a href="#contato" class="mobile-link block py-2 text-gray-200 hover:text-jm-cyan">Contato</a>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-6 space-y-3 shadow-lg">
+            <a href="#inicio" class="mobile-link block py-2 text-slate-700 font-medium hover:text-jm-teal">Início</a>
+            <a href="#servicos" class="mobile-link block py-2 text-slate-700 font-medium hover:text-jm-teal">Serviços</a>
+            <a href="#equipamentos" class="mobile-link block py-2 text-slate-700 font-medium hover:text-jm-teal">Equipamentos</a>
+            <a href="#galeria" class="mobile-link block py-2 text-slate-700 font-medium hover:text-jm-teal">Galeria</a>
+            <a href="#experiencia" class="mobile-link block py-2 text-slate-700 font-medium hover:text-jm-teal">Experiência</a>
+            <a href="#contato" class="mobile-link block py-2 text-slate-700 font-medium hover:text-jm-teal">Contato</a>
         </div>
     </header>
 
@@ -158,20 +188,20 @@
              2. HERO SECTION (SLIDESHOW NO FUNDO)
         ========================================= -->
         <section id="inicio" class="relative min-h-screen flex items-center pt-28 pb-20 overflow-hidden bg-jm-bg">
-            <!-- Slideshow de Fotos (pasta hero/) -->
+            <!-- Slideshow de Fotos (pasta principal) -->
             <div class="absolute inset-0 z-0 overflow-hidden pointer-events-none">
-                <img src="hero/slide 1.jpg" alt="Evento JM Eventos 1" class="hero-slide active"
-                     onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='hero/slide 1.jpeg';}">
-                <img src="hero/slide 2.jpg" alt="Evento JM Eventos 2" class="hero-slide"
-                     onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='hero/slide 2.jpeg';}">
-                <img src="hero/slide 3.jpg" alt="Evento JM Eventos 3" class="hero-slide"
-                     onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='hero/slide 3.jpeg';}">
-                <img src="hero/slide 4.jpg" alt="Evento JM Eventos 4" class="hero-slide"
-                     onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='hero/slide 4.jpeg';}">
+                <img src="slide 1.jpg" alt="Evento JM Eventos 1" class="hero-slide active"
+                     onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='slide 1.jpeg';}">
+                <img src="slide 2.jpg" alt="Evento JM Eventos 2" class="hero-slide"
+                     onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='slide 2.jpeg';}">
+                <img src="slide 3.jpg" alt="Evento JM Eventos 3" class="hero-slide"
+                     onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='slide 3.jpeg';}">
+                <img src="slide 4.jpg" alt="Evento JM Eventos 4" class="hero-slide"
+                     onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='slide 4.jpeg';}">
             </div>
 
-            <!-- Overlay escuro e degradê suave para fundir com a próxima seção -->
-            <div class="absolute inset-0 z-0 bg-gradient-to-b from-jm-bg/80 via-jm-bg/65 to-jm-bg pointer-events-none"></div>
+            <!-- Overlay escuro sutil para destacar as fotos mantendo a leitura do texto -->
+            <div class="absolute inset-0 z-0 bg-gradient-to-b from-jm-bg/50 via-jm-bg/35 to-jm-bg/85 pointer-events-none"></div>
             <div class="absolute -top-32 -left-32 w-[520px] h-[520px] rounded-full hero-glow-1 blur-3xl pointer-events-none"></div>
             <div class="absolute bottom-0 right-0 w-[600px] h-[600px] rounded-full hero-glow-2 blur-3xl pointer-events-none"></div>
 
@@ -218,43 +248,165 @@
         <!-- ========================================
              3. NOSSOS SERVIÇOS
         ========================================= -->
-        <section id="servicos" class="relative py-24 bg-jm-bg">
+        <section id="servicos" class="relative py-24 bg-white">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center max-w-2xl mx-auto mb-16 reveal">
-                    <span class="text-jm-cyan text-xs font-bold uppercase tracking-widest">O que fazemos</span>
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2 mb-4">Nossos Serviços</h2>
-                    <p class="text-gray-400">Soluções completas de áudio, iluminação e estrutura sob medida para o porte do seu evento.</p>
+                    <span class="text-jm-teal text-xs font-bold uppercase tracking-widest">O que fazemos</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-jm-navy mt-2 mb-4">Nossos Serviços</h2>
+                    <p class="text-slate-600">Soluções completas de áudio, iluminação e estrutura sob medida para o porte do seu evento.</p>
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                    <div class="p-7 rounded-2xl bg-jm-card hover:bg-white/[0.04] transition-all reveal">
-                        <div class="w-12 h-12 rounded-xl bg-jm-cyan/10 text-jm-cyan flex items-center justify-center mb-5">
+                    <div class="p-7 rounded-2xl bg-jm-light border border-slate-200/80 hover:border-jm-teal/40 hover:shadow-xl hover:shadow-jm-teal/10 transition-all reveal">
+                        <div class="w-12 h-12 rounded-xl bg-jm-teal/10 text-jm-teal flex items-center justify-center mb-5">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2z"/>
                             </svg>
                         </div>
-                        <h3 class="text-xl font-bold text-white mb-2">Sonorização Profissional</h3>
-                        <p class="text-sm text-gray-400 leading-relaxed">Sistemas de áudio com alta definição para bandas ao vivo, DJs, cerimônias e palestras.</p>
+                        <h3 class="text-xl font-bold text-jm-navy mb-2">Sonorização Profissional</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">Sistemas de áudio com alta definição para bandas ao vivo, DJs, cerimônias e palestras.</p>
                     </div>
 
-                    <div class="p-7 rounded-2xl bg-jm-card hover:bg-white/[0.04] transition-all reveal">
-                        <div class="w-12 h-12 rounded-xl bg-jm-teal/15 text-jm-cyan flex items-center justify-center mb-5">
+                    <div class="p-7 rounded-2xl bg-jm-light border border-slate-200/80 hover:border-jm-teal/40 hover:shadow-xl hover:shadow-jm-teal/10 transition-all reveal">
+                        <div class="w-12 h-12 rounded-xl bg-jm-cyan/15 text-jm-teal flex items-center justify-center mb-5">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
                             </svg>
                         </div>
-                        <h3 class="text-xl font-bold text-white mb-2">Iluminação Cênica &amp; Pista</h3>
-                        <p class="text-sm text-gray-400 leading-relaxed">Moving heads, canhões de LED e efeitos sincronizados para valorizar cada ambiente.</p>
+                        <h3 class="text-xl font-bold text-jm-navy mb-2">Iluminação Cênica &amp; Pista</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">Moving heads, canhões de LED e efeitos sincronizados para valorizar cada ambiente.</p>
                     </div>
 
-                    <div class="p-7 rounded-2xl bg-jm-card hover:bg-white/[0.04] transition-all reveal">
-                        <div class="w-12 h-12 rounded-xl bg-jm-cyan/10 text-jm-cyan flex items-center justify-center mb-5">
+                    <div class="p-7 rounded-2xl bg-jm-light border border-slate-200/80 hover:border-jm-teal/40 hover:shadow-xl hover:shadow-jm-teal/10 transition-all reveal">
+                        <div class="w-12 h-12 rounded-xl bg-jm-teal/10 text-jm-teal flex items-center justify-center mb-5">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6h16M4 10h16M4 14h16M4 18h16"/>
                             </svg>
                         </div>
-                        <h3 class="text-xl font-bold text-white mb-2">Estruturas &amp; Painel de LED</h3>
-                        <p class="text-sm text-gray-400 leading-relaxed">Box truss em alumínio, montagem de palcos e painéis de LED de alta resolução.</p>
+                        <h3 class="text-xl font-bold text-jm-navy mb-2">Estruturas &amp; Painel de LED</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">Box truss em alumínio, montagem de palcos e painéis de LED de alta resolução.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             4. NOSSOS EQUIPAMENTOS (ABAS INTERATIVAS)
+        ========================================= -->
+        <section id="equipamentos" class="relative py-24 bg-jm-light">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 reveal">
+                    <div>
+                        <span class="text-jm-teal text-xs font-bold uppercase tracking-widest">Estrutura Própria</span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-jm-navy mt-2 uppercase tracking-tight">
+                            Equipamentos para o seu evento
+                        </h2>
+                    </div>
+                    <p class="text-slate-600 max-w-sm text-sm leading-relaxed">
+                        Cada linha pode ser locada sozinha ou combinada com as outras no mesmo orçamento.
+                    </p>
+                </div>
+
+                <!-- Abas de seleção -->
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-x-6 gap-y-4 mb-12 reveal" id="equip-tabs">
+                    <button type="button" class="equip-tab text-left pt-3 border-t-2 border-jm-teal text-jm-navy font-bold text-sm transition-colors" data-equip="caixa">
+                        Caixa de som
+                    </button>
+                    <button type="button" class="equip-tab text-left pt-3 border-t-2 border-slate-300 text-slate-500 hover:text-jm-navy font-medium text-sm transition-colors" data-equip="iluminacao">
+                        Iluminação cênica
+                    </button>
+                    <button type="button" class="equip-tab text-left pt-3 border-t-2 border-slate-300 text-slate-500 hover:text-jm-navy font-medium text-sm transition-colors" data-equip="mesas">
+                        Mesas e controle
+                    </button>
+                    <button type="button" class="equip-tab text-left pt-3 border-t-2 border-slate-300 text-slate-500 hover:text-jm-navy font-medium text-sm transition-colors" data-equip="trelica">
+                        Estruturas e treliças
+                    </button>
+                    <button type="button" class="equip-tab text-left pt-3 border-t-2 border-slate-300 text-slate-500 hover:text-jm-navy font-medium text-sm transition-colors" data-equip="led">
+                        Painel de LED
+                    </button>
+                </div>
+
+                <!-- Painel de exibição do equipamento selecionado -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center reveal">
+                    <!-- Imagem menor à esquerda -->
+                    <div class="lg:col-span-5">
+                        <div class="rounded-2xl overflow-hidden bg-white h-64 sm:h-72 lg:h-80 shadow-xl shadow-slate-200/70 border border-slate-200">
+                            <img id="equip-img"
+                                 src="caixa.jpg"
+                                 alt="Caixa de som"
+                                 onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src=this.src.replace(/\.jpg$/i,'.jpeg');}"
+                                 class="w-full h-full object-cover transition-opacity duration-300">
+                        </div>
+                    </div>
+
+                    <!-- Informações e especificações à direita -->
+                    <div class="lg:col-span-7">
+                        <h3 id="equip-title" class="text-2xl sm:text-3xl font-extrabold text-jm-navy uppercase tracking-tight mb-3">
+                            Caixa de som
+                        </h3>
+                        <p id="equip-desc" class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+                            Sistemas de sonorização profissional com caixas ativas, subwoofers e retorno de palco para som limpo e potente em qualquer ambiente.
+                        </p>
+
+                        <!-- Linhas de especificações -->
+                        <div id="equip-specs" class="divide-y divide-slate-200 border-t border-b border-slate-200 mb-7">
+                            <div class="py-3 grid grid-cols-3 gap-4 items-center">
+                                <span class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Uso</span>
+                                <span class="col-span-2 text-sm text-jm-navy font-semibold">Casamentos, shows, DJs e palestras</span>
+                            </div>
+                            <div class="py-3 grid grid-cols-3 gap-4 items-center">
+                                <span class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Cobertura</span>
+                                <span class="col-span-2 text-sm text-jm-navy font-semibold">Ambientes internos e áreas abertas</span>
+                            </div>
+                            <div class="py-3 grid grid-cols-3 gap-4 items-center">
+                                <span class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Operação</span>
+                                <span class="col-span-2 text-sm text-jm-navy font-semibold">Montagem e regulagem pela equipe JM</span>
+                            </div>
+                        </div>
+
+                        <a id="equip-cta"
+                           href="https://wa.me/5548996738794?text=Ol%C3%A1!%20Gostaria%20de%20or%C3%A7ar%20caixa%20de%20som%20para%20o%20meu%20evento."
+                           target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-jm-teal text-white hover:brightness-110 font-semibold text-sm transition-all shadow-md shadow-jm-teal/20">
+                            <span id="equip-cta-text">Orçar caixa de som</span>
+                            <span aria-hidden="true">&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             5. COMO TRABALHAMOS (4 PASSOS)
+        ========================================= -->
+        <section id="como-trabalhamos" class="relative py-24 bg-white bg-halftone">
+            <div class="absolute inset-0 bg-gradient-to-b from-white via-transparent to-white pointer-events-none"></div>
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                    <span class="text-jm-teal text-xs font-bold uppercase tracking-widest">Processo Simples</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-jm-navy mt-2 mb-4">Como Trabalhamos</h2>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="p-6 rounded-2xl bg-jm-light border border-slate-200/80 shadow-sm reveal">
+                        <span class="text-3xl font-black text-jm-teal/40">01</span>
+                        <h3 class="text-lg font-bold text-jm-navy mt-2 mb-2">Contato &amp; Briefing</h3>
+                        <p class="text-sm text-slate-600">Entendemos o tipo, local e quantidade de convidados do seu evento.</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-jm-light border border-slate-200/80 shadow-sm reveal">
+                        <span class="text-3xl font-black text-jm-teal/40">02</span>
+                        <h3 class="text-lg font-bold text-jm-navy mt-2 mb-2">Orçamento Sob Medida</h3>
+                        <p class="text-sm text-slate-600">Montamos a proposta técnica ideal para o seu objetivo e espaço.</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-jm-light border border-slate-200/80 shadow-sm reveal">
+                        <span class="text-3xl font-black text-jm-teal/40">03</span>
+                        <h3 class="text-lg font-bold text-jm-navy mt-2 mb-2">Montagem Pontual</h3>
+                        <p class="text-sm text-slate-600">Chegamos com antecedência para instalação limpa, segura e testes de som e luz.</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-jm-light border border-slate-200/80 shadow-sm reveal">
+                        <span class="text-3xl font-black text-jm-teal/40">04</span>
+                        <h3 class="text-lg font-bold text-jm-navy mt-2 mb-2">Operação Técnica</h3>
+                        <p class="text-sm text-slate-600">Acompanhamento completo durante todo o evento do início ao fim.</p>
                     </div>
                 </div>
             </div>
@@ -302,7 +454,7 @@
                     <div class="lg:col-span-5">
                         <div class="rounded-2xl overflow-hidden bg-jm-card h-64 sm:h-72 lg:h-80 shadow-xl">
                             <img id="equip-img"
-                                 src="equipamentos/caixa.jpg"
+                                 src="caixa.jpg"
                                  alt="Caixa de som"
                                  onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src=this.src.replace(/\.jpg$/i,'.jpeg');}"
                                  class="w-full h-full object-cover transition-opacity duration-300">
@@ -410,10 +562,10 @@
                 <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal"
                      data-category="video"
                      data-title="Formatura"
-                     data-video-url="videos/video 1.mp4">
+                     data-video-url="video 1.mp4">
                     <div class="aspect-video relative overflow-hidden bg-black">
                         <video class="hover-video w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" muted loop playsinline preload="metadata">
-                            <source src="videos/video 1.mp4" type="video/mp4">
+                            <source src="video 1.mp4" type="video/mp4">
                         </video>
                         <div class="absolute inset-0 flex items-center justify-center bg-black/30 group-hover:bg-black/60 transition-colors">
                             <span class="w-11 h-11 rounded-full bg-jm-cyan/90 text-jm-bg flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
@@ -430,10 +582,10 @@
                 <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal"
                      data-category="video"
                      data-title="Casamento"
-                     data-video-url="videos/video 2.mp4">
+                     data-video-url="video 2.mp4">
                     <div class="aspect-video relative overflow-hidden bg-black">
                         <video class="hover-video w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" muted loop playsinline preload="metadata">
-                            <source src="videos/video 2.mp4" type="video/mp4">
+                            <source src="video 2.mp4" type="video/mp4">
                         </video>
                         <div class="absolute inset-0 flex items-center justify-center bg-black/30 group-hover:bg-black/60 transition-colors">
                             <span class="w-11 h-11 rounded-full bg-jm-cyan/90 text-jm-bg flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
@@ -450,11 +602,11 @@
                 <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal"
                      data-category="foto"
                      data-title="Iluminação Cênica e Palco"
-                     data-img="fotos/foto 1.jpg">
+                     data-img="foto 1.jpeg">
                     <div class="aspect-video overflow-hidden">
-                        <img src="fotos/foto 1.jpg" alt="Iluminação Cênica e Palco"
+                        <img src="foto 1.jpeg" alt="Iluminação Cênica e Palco"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                             onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='fotos/foto 1.jpeg';this.closest('.gallery-item').dataset.img='fotos/foto 1.jpeg';}">
+                             onerror="if(!this.dataset.triedJpg){this.dataset.triedJpg='1';this.src='foto 1.jpg';this.closest('.gallery-item').dataset.img='foto 1.jpg';}">
                     </div>
                     <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-4 text-center pointer-events-none">
                         <h3 class="text-white font-bold text-sm sm:text-base tracking-wide">Iluminação Cênica e Palco</h3>
@@ -465,11 +617,11 @@
                 <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal"
                      data-category="foto"
                      data-title="Mesa de Som & Operação"
-                     data-img="fotos/foto 2.jpg">
+                     data-img="foto 2.jpeg">
                     <div class="aspect-video overflow-hidden">
-                        <img src="fotos/foto 2.jpg" alt="Mesa de Som e Operação"
+                        <img src="foto 2.jpeg" alt="Mesa de Som e Operação"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                             onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='fotos/foto 2.jpeg';this.closest('.gallery-item').dataset.img='fotos/foto 2.jpeg';}">
+                             onerror="if(!this.dataset.triedJpg){this.dataset.triedJpg='1';this.src='foto 2.jpg';this.closest('.gallery-item').dataset.img='foto 2.jpg';}">
                     </div>
                     <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-4 text-center pointer-events-none">
                         <h3 class="text-white font-bold text-sm sm:text-base tracking-wide">Mesa de Som &amp; Operação</h3>
@@ -480,11 +632,11 @@
                 <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal"
                      data-category="foto"
                      data-title="Shows & Festas"
-                     data-img="fotos/foto 3.jpg">
+                     data-img="foto 3.jpg">
                     <div class="aspect-video overflow-hidden">
-                        <img src="fotos/foto 3.jpg" alt="Shows e Festas"
+                        <img src="foto 3.jpg" alt="Shows e Festas"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                             onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='fotos/foto 3.jpeg';this.closest('.gallery-item').dataset.img='fotos/foto 3.jpeg';}">
+                             onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='foto 3.jpeg';this.closest('.gallery-item').dataset.img='foto 3.jpeg';}">
                     </div>
                     <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-4 text-center pointer-events-none">
                         <h3 class="text-white font-bold text-sm sm:text-base tracking-wide">Shows &amp; Festas</h3>
@@ -495,11 +647,11 @@
                 <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal"
                      data-category="foto"
                      data-title="Microfones & Corporativo"
-                     data-img="fotos/foto 4.jpg">
+                     data-img="foto 4.jpg">
                     <div class="aspect-video overflow-hidden">
-                        <img src="fotos/foto 4.jpg" alt="Microfones e Corporativo"
+                        <img src="foto 4.jpg" alt="Microfones e Corporativo"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                             onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='fotos/foto 4.jpeg';this.closest('.gallery-item').dataset.img='fotos/foto 4.jpeg';}">
+                             onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='foto 4.jpeg';this.closest('.gallery-item').dataset.img='foto 4.jpeg';}">
                     </div>
                     <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-4 text-center pointer-events-none">
                         <h3 class="text-white font-bold text-sm sm:text-base tracking-wide">Microfones &amp; Corporativo</h3>
@@ -510,11 +662,11 @@
                 <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal"
                      data-category="foto"
                      data-title="Evento 5"
-                     data-img="fotos/foto 5.jpg">
+                     data-img="foto 5.jpg">
                     <div class="aspect-video overflow-hidden">
-                        <img src="fotos/foto 5.jpg" alt="Evento 5"
+                        <img src="foto 5.jpg" alt="Evento 5"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                             onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='fotos/foto 5.jpeg';this.closest('.gallery-item').dataset.img='fotos/foto 5.jpeg';}">
+                             onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='foto 5.jpeg';this.closest('.gallery-item').dataset.img='foto 5.jpeg';}">
                     </div>
                     <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-4 text-center pointer-events-none">
                         <h3 class="text-white font-bold text-sm sm:text-base tracking-wide">Evento 5</h3>
@@ -525,11 +677,11 @@
                 <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal"
                      data-category="foto"
                      data-title="Evento 6"
-                     data-img="fotos/foto 6.jpg">
+                     data-img="foto 6.jpg">
                     <div class="aspect-video overflow-hidden">
-                        <img src="fotos/foto 6.jpg" alt="Evento 6"
+                        <img src="foto 6.jpg" alt="Evento 6"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                             onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='fotos/foto 6.jpeg';this.closest('.gallery-item').dataset.img='fotos/foto 6.jpeg';}">
+                             onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='foto 6.jpeg';this.closest('.gallery-item').dataset.img='foto 6.jpeg';}">
                     </div>
                     <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-4 text-center pointer-events-none">
                         <h3 class="text-white font-bold text-sm sm:text-base tracking-wide">Evento 6</h3>
@@ -540,11 +692,11 @@
                 <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal"
                      data-category="foto"
                      data-title="Evento 7"
-                     data-img="fotos/foto 7.jpg">
+                     data-img="foto 7.jpg">
                     <div class="aspect-video overflow-hidden">
-                        <img src="fotos/foto 7.jpg" alt="Evento 7"
+                        <img src="foto 7.jpg" alt="Evento 7"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                             onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='fotos/foto 7.jpeg';this.closest('.gallery-item').dataset.img='fotos/foto 7.jpeg';}">
+                             onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='foto 7.jpeg';this.closest('.gallery-item').dataset.img='foto 7.jpeg';}">
                     </div>
                     <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-4 text-center pointer-events-none">
                         <h3 class="text-white font-bold text-sm sm:text-base tracking-wide">Evento 7</h3>
@@ -555,11 +707,11 @@
                 <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal"
                      data-category="foto"
                      data-title="Evento 8"
-                     data-img="fotos/foto 8.jpg">
+                     data-img="foto 8.jpg">
                     <div class="aspect-video overflow-hidden">
-                        <img src="fotos/foto 8.jpg" alt="Evento 8"
+                        <img src="foto 8.jpg" alt="Evento 8"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                             onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='fotos/foto 8.jpeg';this.closest('.gallery-item').dataset.img='fotos/foto 8.jpeg';}">
+                             onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='foto 8.jpeg';this.closest('.gallery-item').dataset.img='foto 8.jpeg';}">
                     </div>
                     <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-4 text-center pointer-events-none">
                         <h3 class="text-white font-bold text-sm sm:text-base tracking-wide">Evento 8</h3>
@@ -570,11 +722,11 @@
                 <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal"
                      data-category="foto"
                      data-title="Evento 9"
-                     data-img="fotos/foto 9.jpg">
+                     data-img="foto 9.jpg">
                     <div class="aspect-video overflow-hidden">
-                        <img src="fotos/foto 9.jpg" alt="Evento 9"
+                        <img src="foto 9.jpg" alt="Evento 9"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                             onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='fotos/foto 9.jpeg';this.closest('.gallery-item').dataset.img='fotos/foto 9.jpeg';}">
+                             onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='foto 9.jpeg';this.closest('.gallery-item').dataset.img='foto 9.jpeg';}">
                     </div>
                     <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-4 text-center pointer-events-none">
                         <h3 class="text-white font-bold text-sm sm:text-base tracking-wide">Evento 9</h3>
@@ -585,11 +737,11 @@
                 <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal"
                      data-category="foto"
                      data-title="Evento 10"
-                     data-img="fotos/foto 10.jpg">
+                     data-img="foto 10.jpg">
                     <div class="aspect-video overflow-hidden">
-                        <img src="fotos/foto 10.jpg" alt="Evento 10"
+                        <img src="foto 10.jpg" alt="Evento 10"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                             onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='fotos/foto 10.jpeg';this.closest('.gallery-item').dataset.img='fotos/foto 10.jpeg';}">
+                             onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='foto 10.jpeg';this.closest('.gallery-item').dataset.img='foto 10.jpeg';}">
                     </div>
                     <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-4 text-center pointer-events-none">
                         <h3 class="text-white font-bold text-sm sm:text-base tracking-wide">Evento 10</h3>
@@ -614,14 +766,14 @@
         <!-- ========================================
              7. NOSSA EXPERIÊNCIA (+20 ANOS)
         ========================================= -->
-        <section id="experiencia" class="relative py-24 bg-jm-bg bg-halftone">
-            <div class="absolute inset-0 bg-gradient-to-b from-jm-bg via-transparent to-jm-bg pointer-events-none"></div>
+        <section id="experiencia" class="relative py-24 bg-jm-light bg-halftone">
+            <div class="absolute inset-0 bg-gradient-to-b from-jm-light via-transparent to-jm-light pointer-events-none"></div>
             <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal">
-                <span class="text-jm-cyan text-xs font-bold uppercase tracking-widest">Trajetória</span>
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2 mb-6">
-                    Mais de <span class="text-jm-cyan">20 anos</span> de experiência
+                <span class="text-jm-teal text-xs font-bold uppercase tracking-widest">Trajetória</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-jm-navy mt-2 mb-6">
+                    Mais de <span class="text-jm-teal">20 anos</span> de experiência
                 </h2>
-                <p class="text-base sm:text-lg text-gray-300 leading-relaxed">
+                <p class="text-base sm:text-lg text-slate-700 leading-relaxed">
                     Há mais de duas décadas, a <strong>JM Eventos</strong> entrega sonorização, iluminação e estrutura técnica com comprometimento, pontualidade e equipamento revisado. Nossa prioridade é transformar cada celebração em um momento marcante, com tranquilidade total para você e seus convidados.
                 </p>
             </div>
@@ -630,26 +782,26 @@
         <!-- ========================================
              8. CONTATO (APENAS FORMULÁRIO CENTRALIZADO)
         ========================================= -->
-        <section id="contato" class="relative py-24 bg-jm-bg">
+        <section id="contato" class="relative py-24 bg-white">
             <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center mb-10 reveal">
-                    <span class="text-jm-cyan text-xs font-bold uppercase tracking-widest">Fale Conosco</span>
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2 mb-3">Solicitar Orçamento Rápido</h2>
-                    <p class="text-gray-400">Preencha os dados abaixo e envie sua solicitação direto para o nosso WhatsApp.</p>
+                    <span class="text-jm-teal text-xs font-bold uppercase tracking-widest">Fale Conosco</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-jm-navy mt-2 mb-3">Solicitar Orçamento Rápido</h2>
+                    <p class="text-slate-600">Preencha os dados abaixo e envie sua solicitação direto para o nosso WhatsApp.</p>
                 </div>
 
-                <form id="quote-form" class="bg-jm-card p-6 sm:p-8 rounded-2xl space-y-5 reveal">
+                <form id="quote-form" class="bg-jm-light border border-slate-200 p-6 sm:p-8 rounded-2xl shadow-lg shadow-slate-200/50 space-y-5 reveal">
                     <div>
-                        <label for="nome" class="block text-sm font-medium text-gray-300 mb-1.5">Seu nome</label>
+                        <label for="nome" class="block text-sm font-semibold text-slate-700 mb-1.5">Seu nome</label>
                         <input type="text" id="nome" required placeholder="Ex: João Silva"
-                               class="w-full px-4 py-3 rounded-xl bg-jm-bg text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-jm-cyan">
+                               class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-jm-teal focus:border-jm-teal">
                     </div>
 
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                         <div>
-                            <label for="tipo-evento" class="block text-sm font-medium text-gray-300 mb-1.5">Tipo de evento</label>
+                            <label for="tipo-evento" class="block text-sm font-semibold text-slate-700 mb-1.5">Tipo de evento</label>
                             <select id="tipo-evento"
-                                    class="w-full px-4 py-3 rounded-xl bg-jm-bg text-white focus:outline-none focus:ring-2 focus:ring-jm-cyan">
+                                    class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 focus:outline-none focus:ring-2 focus:ring-jm-teal focus:border-jm-teal">
                                 <option>Casamento</option>
                                 <option>Formatura</option>
                                 <option>Aniversário / 15 Anos</option>
@@ -659,20 +811,20 @@
                             </select>
                         </div>
                         <div>
-                            <label for="data-evento" class="block text-sm font-medium text-gray-300 mb-1.5">Data prevista</label>
+                            <label for="data-evento" class="block text-sm font-semibold text-slate-700 mb-1.5">Data prevista</label>
                             <input type="date" id="data-evento"
-                                   class="w-full px-4 py-3 rounded-xl bg-jm-bg text-white focus:outline-none focus:ring-2 focus:ring-jm-cyan">
+                                   class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 focus:outline-none focus:ring-2 focus:ring-jm-teal focus:border-jm-teal">
                         </div>
                     </div>
 
                     <div>
-                        <label for="mensagem" class="block text-sm font-medium text-gray-300 mb-1.5">Detalhes do evento</label>
+                        <label for="mensagem" class="block text-sm font-semibold text-slate-700 mb-1.5">Detalhes do evento</label>
                         <textarea id="mensagem" rows="4" placeholder="Conte um pouco sobre o local, número de convidados e o que você precisa..."
-                                  class="w-full px-4 py-3 rounded-xl bg-jm-bg text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-jm-cyan"></textarea>
+                                  class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-jm-teal focus:border-jm-teal"></textarea>
                     </div>
 
                     <button type="submit"
-                            class="w-full py-4 rounded-xl bg-jm-cyan text-jm-bg font-bold text-base hover:brightness-110 transition-all shadow-lg shadow-jm-cyan/20">
+                            class="w-full py-4 rounded-xl bg-jm-teal text-white font-bold text-base hover:brightness-110 transition-all shadow-lg shadow-jm-teal/25">
                         Enviar pelo WhatsApp
                     </button>
                 </form>
@@ -683,19 +835,19 @@
     <!-- ========================================
          9. RODAPÉ
     ========================================= -->
-    <footer class="bg-jm-bg py-12">
+    <footer class="bg-jm-navy py-12">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8">
                 <a href="#inicio" class="flex items-center">
                     <svg class="h-14 sm:h-16 w-auto" viewBox="0 0 180 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <text x="4" y="46" font-family="Inter, sans-serif" font-weight="900" font-size="48" fill="#00d4ff">J</text>
                         <text x="34" y="46" font-family="Inter, sans-serif" font-weight="900" font-size="48" fill="#008f95">M</text>
-                        <rect x="4" y="34" width="84" height="16" rx="2" fill="#070709" fill-opacity="0.9"/>
+                        <rect x="4" y="34" width="84" height="16" rx="2" fill="#0b1922" fill-opacity="0.9"/>
                         <text x="46" y="46" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="11" letter-spacing="4" fill="#FFFFFF">EVENTOS</text>
                     </svg>
                 </a>
 
-                <div class="flex flex-wrap items-center justify-center gap-6 text-sm text-gray-400">
+                <div class="flex flex-wrap items-center justify-center gap-6 text-sm text-gray-300">
                     <a href="#servicos" class="hover:text-jm-cyan transition-colors">Serviços</a>
                     <a href="#equipamentos" class="hover:text-jm-cyan transition-colors">Equipamentos</a>
                     <a href="#galeria" class="hover:text-jm-cyan transition-colors">Galeria</a>
@@ -703,7 +855,7 @@
                     <a href="https://wa.me/5548996738794" target="_blank" rel="noopener noreferrer" class="hover:text-jm-cyan transition-colors">(48) 99673-8794</a>
                 </div>
             </div>
-            <p class="text-center text-xs text-gray-500">
+            <p class="text-center text-xs text-gray-400">
                 &copy; 2026 JM Eventos — Tubarão - SC. Todos os direitos reservados.
             </p>
         </div>
@@ -905,13 +1057,13 @@
             });
         });
 
-        // 7. Abas interativas de Equipamentos (pasta local equipamentos/)
+        // 7. Abas interativas de Equipamentos (pasta principal)
         const equipamentosData = {
             caixa: {
                 title: 'Caixa de som',
                 cta: 'Orçar caixa de som',
                 desc: 'Sistemas de sonorização profissional com caixas ativas, subwoofers e retorno de palco para som limpo e potente em qualquer ambiente.',
-                img: 'equipamentos/caixa.jpg',
+                img: 'caixa.jpg',
                 specs: [
                     ['Uso', 'Casamentos, shows, DJs e palestras'],
                     ['Cobertura', 'Ambientes internos e áreas abertas'],
@@ -922,7 +1074,7 @@
                 title: 'Iluminação cênica',
                 cta: 'Orçar iluminação cênica',
                 desc: 'Moving heads, canhões de LED e iluminação decorativa para criar a atmosfera ideal na cerimônia, no palco e na pista de dança.',
-                img: 'equipamentos/iluminacao.jpg',
+                img: 'iluminacao.jpg',
                 specs: [
                     ['Efeitos', 'Moving heads, par LED e ribaltas'],
                     ['Controle', 'Cenas programadas via DMX'],
@@ -933,7 +1085,7 @@
                 title: 'Mesas e controle',
                 cta: 'Orçar mesas e controle',
                 desc: 'Controle preciso de som e luz ao vivo, garantindo equilíbrio técnico do início ao fim do seu evento com operação especializada.',
-                img: 'equipamentos/mesas.jpg',
+                img: 'mesas.jpg',
                 specs: [
                     ['Som', 'Mesa digital e analógica'],
                     ['Luz', 'Mesa DMX para controle ao vivo'],
@@ -944,7 +1096,7 @@
                 title: 'Estruturas e treliças',
                 cta: 'Orçar estruturas e treliças',
                 desc: 'Estruturas metálicas em box truss de alumínio para sustentação segura de iluminação, som e banners.',
-                img: 'equipamentos/trelica.jpg',
+                img: 'trelica.jpeg',
                 specs: [
                     ['Material', 'Box truss em alumínio resistente'],
                     ['Formatos', 'Trave, grid, pórtico e palco'],
@@ -955,7 +1107,7 @@
                 title: 'Painel de LED',
                 cta: 'Orçar painel de LED',
                 desc: 'Painéis de LED de alta definição para projeção de vídeos, fotos, identidade visual de marcas e cenários dinâmicos.',
-                img: 'equipamentos/led.jpg',
+                img: 'led.jpg',
                 specs: [
                     ['Uso', 'Shows, formaturas, casamentos e palestras'],
                     ['Visual', 'Alto brilho e contraste interno e externo'],
@@ -979,11 +1131,11 @@
                 if (!data) return;
 
                 equipTabs.forEach(t => {
-                    t.classList.remove('border-jm-cyan', 'text-white', 'font-bold');
-                    t.classList.add('border-white/15', 'text-gray-400', 'font-medium');
+                    t.classList.remove('border-jm-teal', 'text-jm-navy', 'font-bold');
+                    t.classList.add('border-slate-300', 'text-slate-500', 'font-medium');
                 });
-                tab.classList.add('border-jm-cyan', 'text-white', 'font-bold');
-                tab.classList.remove('border-white/15', 'text-gray-400', 'font-medium');
+                tab.classList.add('border-jm-teal', 'text-jm-navy', 'font-bold');
+                tab.classList.remove('border-slate-300', 'text-slate-500', 'font-medium');
 
                 equipImg.style.opacity = '0.25';
                 setTimeout(() => {
@@ -997,8 +1149,8 @@
                 equipDesc.textContent = data.desc;
                 equipSpecs.innerHTML = data.specs.map(([label, value]) => `
                     <div class="py-3 grid grid-cols-3 gap-4 items-center">
-                        <span class="text-xs uppercase tracking-wider text-gray-500 font-semibold">${label}</span>
-                        <span class="col-span-2 text-sm text-white font-semibold">${value}</span>
+                        <span class="text-xs uppercase tracking-wider text-slate-500 font-semibold">${label}</span>
+                        <span class="col-span-2 text-sm text-jm-navy font-semibold">${value}</span>
                     </div>
                 `).join('');
                 equipCtaText.textContent = data.cta;
