@@ -387,215 +387,123 @@
 
         <!-- ========================================
              6. GALERIA (NOSSO TRABALHO NA PRÁTICA)
-             Vídeos: videos/video 1.mp4 e videos/video 2.mp4
-             Fotos: fotos/foto 1.jpg(.jpeg) até foto 10
+             Fotos: fotos/foto 1.jpg(.jpeg) até foto 12
         ========================================= -->
         <section id="galeria" class="relative py-24 bg-jm-bg">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
-                    <div>
-                        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-2">Nosso Trabalho na Prática</h2>
-                        <p class="text-gray-400">Confira registros de montagens, iluminação cênica e energia de pista.</p>
-                    </div>
-
-                    <!-- Filtros -->
-                    <div class="inline-flex bg-jm-card p-1.5 rounded-xl self-start md:self-auto">
-                        <button type="button" class="filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-jm-cyan text-jm-bg transition-all" data-filter="all">Todos</button>
-                        <button type="button" class="filter-btn px-4 py-2 rounded-lg text-sm font-semibold text-gray-300 hover:text-white transition-all" data-filter="foto">Fotos</button>
-                        <button type="button" class="filter-btn px-4 py-2 rounded-lg text-sm font-semibold text-gray-300 hover:text-white transition-all" data-filter="video">Vídeos Curtos</button>
-                    </div>
+                <div class="mb-12 reveal">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-2">Nosso Trabalho na Prática</h2>
+                    <p class="text-gray-400">Confira registros de montagens, iluminação cênica e energia de pista.</p>
                 </div>
             </div>
 
             <!-- Grid Mosaico de Ponta a Ponta (pequeno espaço entre as fotos) -->
             <div class="w-full grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-1 sm:gap-1.5">
-                <!-- VIDEO 1: Casamento -->
-                <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal"
-                     data-category="video"
-                     data-title="Formatura"
-                     data-video-url="videos/video 1.mp4">
-                    <div class="aspect-video relative overflow-hidden bg-black">
-                        <video class="hover-video w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" muted loop playsinline preload="metadata">
-                            <source src="videos/video 1.mp4" type="video/mp4">
-                        </video>
-                        <div class="absolute inset-0 flex items-center justify-center bg-black/30 group-hover:bg-black/60 transition-colors">
-                            <span class="w-11 h-11 rounded-full bg-jm-cyan/90 text-jm-bg flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
-                                <svg class="w-5 h-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-                            </span>
-                        </div>
-                    </div>
-                    <div class="absolute inset-0 flex items-end justify-center p-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
-                        <h3 class="text-white font-bold text-sm tracking-wide">Casamento</h3>
-                    </div>
-                </div>
-
-                <!-- VIDEO 2: Formatura -->
-                <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal"
-                     data-category="video"
-                     data-title="Casamento"
-                     data-video-url="videos/video 2.mp4">
-                    <div class="aspect-video relative overflow-hidden bg-black">
-                        <video class="hover-video w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" muted loop playsinline preload="metadata">
-                            <source src="videos/video 2.mp4" type="video/mp4">
-                        </video>
-                        <div class="absolute inset-0 flex items-center justify-center bg-black/30 group-hover:bg-black/60 transition-colors">
-                            <span class="w-11 h-11 rounded-full bg-jm-cyan/90 text-jm-bg flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
-                                <svg class="w-5 h-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-                            </span>
-                        </div>
-                    </div>
-                    <div class="absolute inset-0 flex items-end justify-center p-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
-                        <h3 class="text-white font-bold text-sm tracking-wide">Formatura</h3>
-                    </div>
-                </div>
-
                 <!-- FOTO 1 -->
-                <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal"
-                     data-category="foto"
-                     data-title="Iluminação Cênica e Palco"
-                     data-img="fotos/foto 1.jpeg">
+                <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal" data-img="fotos/foto 1.jpeg">
                     <div class="aspect-video overflow-hidden">
-                        <img src="fotos/foto 1.jpeg" alt="Iluminação Cênica e Palco"
+                        <img src="fotos/foto 1.jpeg" alt="JM Eventos"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                              onerror="if(!this.dataset.triedJpg){this.dataset.triedJpg='1';this.src='fotos/foto 1.jpg';this.closest('.gallery-item').dataset.img='fotos/foto 1.jpg';}">
-                    </div>
-                    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-4 text-center pointer-events-none">
-                        <h3 class="text-white font-bold text-sm sm:text-base tracking-wide">Iluminação Cênica e Palco</h3>
                     </div>
                 </div>
 
                 <!-- FOTO 2 -->
-                <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal"
-                     data-category="foto"
-                     data-title="Mesa de Som & Operação"
-                     data-img="fotos/foto 2.jpeg">
+                <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal" data-img="fotos/foto 2.jpeg">
                     <div class="aspect-video overflow-hidden">
-                        <img src="fotos/foto 2.jpeg" alt="Mesa de Som e Operação"
+                        <img src="fotos/foto 2.jpeg" alt="JM Eventos"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                              onerror="if(!this.dataset.triedJpg){this.dataset.triedJpg='1';this.src='fotos/foto 2.jpg';this.closest('.gallery-item').dataset.img='fotos/foto 2.jpg';}">
-                    </div>
-                    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-4 text-center pointer-events-none">
-                        <h3 class="text-white font-bold text-sm sm:text-base tracking-wide">Mesa de Som &amp; Operação</h3>
                     </div>
                 </div>
 
                 <!-- FOTO 3 -->
-                <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal"
-                     data-category="foto"
-                     data-title="Shows & Festas"
-                     data-img="fotos/foto 3.jpg">
+                <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal" data-img="fotos/foto 3.jpg">
                     <div class="aspect-video overflow-hidden">
-                        <img src="fotos/foto 3.jpg" alt="Shows e Festas"
+                        <img src="fotos/foto 3.jpg" alt="JM Eventos"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                              onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='fotos/foto 3.jpeg';this.closest('.gallery-item').dataset.img='fotos/foto 3.jpeg';}">
-                    </div>
-                    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-4 text-center pointer-events-none">
-                        <h3 class="text-white font-bold text-sm sm:text-base tracking-wide">Shows &amp; Festas</h3>
                     </div>
                 </div>
 
                 <!-- FOTO 4 -->
-                <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal"
-                     data-category="foto"
-                     data-title="Microfones & Corporativo"
-                     data-img="fotos/foto 4.jpg">
+                <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal" data-img="fotos/foto 4.jpg">
                     <div class="aspect-video overflow-hidden">
-                        <img src="fotos/foto 4.jpg" alt="Microfones e Corporativo"
+                        <img src="fotos/foto 4.jpg" alt="JM Eventos"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                              onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='fotos/foto 4.jpeg';this.closest('.gallery-item').dataset.img='fotos/foto 4.jpeg';}">
-                    </div>
-                    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-4 text-center pointer-events-none">
-                        <h3 class="text-white font-bold text-sm sm:text-base tracking-wide">Microfones &amp; Corporativo</h3>
                     </div>
                 </div>
 
                 <!-- FOTO 5 -->
-                <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal"
-                     data-category="foto"
-                     data-title="Evento 5"
-                     data-img="fotos/foto 5.jpg">
+                <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal" data-img="fotos/foto 5.jpg">
                     <div class="aspect-video overflow-hidden">
-                        <img src="fotos/foto 5.jpg" alt="Evento 5"
+                        <img src="fotos/foto 5.jpg" alt="JM Eventos"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                              onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='fotos/foto 5.jpeg';this.closest('.gallery-item').dataset.img='fotos/foto 5.jpeg';}">
-                    </div>
-                    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-4 text-center pointer-events-none">
-                        <h3 class="text-white font-bold text-sm sm:text-base tracking-wide">Evento 5</h3>
                     </div>
                 </div>
 
                 <!-- FOTO 6 -->
-                <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal"
-                     data-category="foto"
-                     data-title="Evento 6"
-                     data-img="fotos/foto 6.jpg">
+                <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal" data-img="fotos/foto 6.jpg">
                     <div class="aspect-video overflow-hidden">
-                        <img src="fotos/foto 6.jpg" alt="Evento 6"
+                        <img src="fotos/foto 6.jpg" alt="JM Eventos"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                              onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='fotos/foto 6.jpeg';this.closest('.gallery-item').dataset.img='fotos/foto 6.jpeg';}">
-                    </div>
-                    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-4 text-center pointer-events-none">
-                        <h3 class="text-white font-bold text-sm sm:text-base tracking-wide">Evento 6</h3>
                     </div>
                 </div>
 
                 <!-- FOTO 7 -->
-                <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal"
-                     data-category="foto"
-                     data-title="Evento 7"
-                     data-img="fotos/foto 7.jpg">
+                <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal" data-img="fotos/foto 7.jpg">
                     <div class="aspect-video overflow-hidden">
-                        <img src="fotos/foto 7.jpg" alt="Evento 7"
+                        <img src="fotos/foto 7.jpg" alt="JM Eventos"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                              onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='fotos/foto 7.jpeg';this.closest('.gallery-item').dataset.img='fotos/foto 7.jpeg';}">
-                    </div>
-                    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-4 text-center pointer-events-none">
-                        <h3 class="text-white font-bold text-sm sm:text-base tracking-wide">Evento 7</h3>
                     </div>
                 </div>
 
                 <!-- FOTO 8 -->
-                <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal"
-                     data-category="foto"
-                     data-title="Evento 8"
-                     data-img="fotos/foto 8.jpg">
+                <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal" data-img="fotos/foto 8.jpg">
                     <div class="aspect-video overflow-hidden">
-                        <img src="fotos/foto 8.jpg" alt="Evento 8"
+                        <img src="fotos/foto 8.jpg" alt="JM Eventos"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                              onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='fotos/foto 8.jpeg';this.closest('.gallery-item').dataset.img='fotos/foto 8.jpeg';}">
-                    </div>
-                    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-4 text-center pointer-events-none">
-                        <h3 class="text-white font-bold text-sm sm:text-base tracking-wide">Evento 8</h3>
                     </div>
                 </div>
 
                 <!-- FOTO 9 -->
-                <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal"
-                     data-category="foto"
-                     data-title="Evento 9"
-                     data-img="fotos/foto 9.jpg">
+                <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal" data-img="fotos/foto 9.jpg">
                     <div class="aspect-video overflow-hidden">
-                        <img src="fotos/foto 9.jpg" alt="Evento 9"
+                        <img src="fotos/foto 9.jpg" alt="JM Eventos"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                              onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='fotos/foto 9.jpeg';this.closest('.gallery-item').dataset.img='fotos/foto 9.jpeg';}">
-                    </div>
-                    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-4 text-center pointer-events-none">
-                        <h3 class="text-white font-bold text-sm sm:text-base tracking-wide">Evento 9</h3>
                     </div>
                 </div>
 
                 <!-- FOTO 10 -->
-                <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal"
-                     data-category="foto"
-                     data-title="Evento 10"
-                     data-img="fotos/foto 10.jpg">
+                <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal" data-img="fotos/foto 10.jpg">
                     <div class="aspect-video overflow-hidden">
-                        <img src="fotos/foto 10.jpg" alt="Evento 10"
+                        <img src="fotos/foto 10.jpg" alt="JM Eventos"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                              onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='fotos/foto 10.jpeg';this.closest('.gallery-item').dataset.img='fotos/foto 10.jpeg';}">
                     </div>
-                    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-4 text-center pointer-events-none">
-                        <h3 class="text-white font-bold text-sm sm:text-base tracking-wide">Evento 10</h3>
+                </div>
+
+                <!-- FOTO 11 -->
+                <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal" data-img="fotos/foto 11.jpg">
+                    <div class="aspect-video overflow-hidden">
+                        <img src="fotos/foto 11.jpg" alt="JM Eventos"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                             onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='fotos/foto 11.jpeg';this.closest('.gallery-item').dataset.img='fotos/foto 11.jpeg';}">
+                    </div>
+                </div>
+
+                <!-- FOTO 12 -->
+                <div class="gallery-item group relative overflow-hidden bg-jm-card cursor-pointer reveal" data-img="fotos/foto 12.jpg">
+                    <div class="aspect-video overflow-hidden">
+                        <img src="fotos/foto 12.jpg" alt="JM Eventos"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                             onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='fotos/foto 12.jpeg';this.closest('.gallery-item').dataset.img='fotos/foto 12.jpeg';}">
                     </div>
                 </div>
             </div>
@@ -722,8 +630,18 @@
         </svg>
     </a>
 
-    <!-- Modal Lightbox (Fotos e Vídeos com Setas Laterais) -->
+    <!-- Modal Lightbox (Fotos com Setas Laterais) -->
     <div id="media-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/95 p-4 backdrop-blur-sm">
+        <!-- Seta Anterior -->
+    <!-- Modal Lightbox (Fotos com Setas Laterais, sem título) -->
+    <div id="media-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/95 p-4 backdrop-blur-sm">
+        <!-- Botão Fechar -->
+        <button id="close-modal-btn" type="button" class="absolute top-4 right-4 z-10 p-2 rounded-full bg-white/10 text-white hover:bg-jm-cyan hover:text-jm-bg transition-colors" aria-label="Fechar">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+            </svg>
+        </button>
+
         <!-- Seta Anterior -->
         <button id="prev-media-btn" type="button" aria-label="Foto anterior"
                 class="hidden absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 z-10 w-11 h-11 rounded-full bg-white/10 hover:bg-jm-cyan hover:text-jm-bg text-white flex items-center justify-center transition-all">
@@ -732,17 +650,7 @@
             </svg>
         </button>
 
-        <div class="relative w-full max-w-5xl bg-jm-card rounded-2xl overflow-hidden shadow-2xl">
-            <div class="flex items-center justify-between px-6 py-4">
-                <h3 id="modal-title" class="text-lg font-bold text-white"></h3>
-                <button id="close-modal-btn" type="button" class="p-2 rounded-lg text-gray-400 hover:text-white hover:bg-white/10 transition-colors" aria-label="Fechar">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                    </svg>
-                </button>
-            </div>
-            <div id="modal-content" class="bg-black flex items-center justify-center min-h-[280px]"></div>
-        </div>
+        <div id="modal-content" class="max-w-5xl w-full flex items-center justify-center"></div>
 
         <!-- Seta Próxima -->
         <button id="next-media-btn" type="button" aria-label="Próxima foto"
@@ -786,43 +694,9 @@
         }, { threshold: 0.12 });
         document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-        // 4. Filtros da Galeria
-        const filterBtns = document.querySelectorAll('.filter-btn');
+        // 4. Galeria e Modal para Fotos com navegação por setas
         const galleryItems = document.querySelectorAll('.gallery-item');
-
-        filterBtns.forEach(btn => {
-            btn.addEventListener('click', () => {
-                const filter = btn.dataset.filter;
-                filterBtns.forEach(b => {
-                    b.classList.remove('bg-jm-cyan', 'text-jm-bg');
-                    b.classList.add('text-gray-300');
-                });
-                btn.classList.add('bg-jm-cyan', 'text-jm-bg');
-                btn.classList.remove('text-gray-300');
-
-                galleryItems.forEach(item => {
-                    const match = filter === 'all' || item.dataset.category === filter;
-                    item.classList.toggle('hidden', !match);
-                });
-            });
-        });
-
-        // 5. Prévia automática ao passar o mouse nos vídeos
-        document.querySelectorAll('.gallery-item[data-category="video"]').forEach(card => {
-            const video = card.querySelector('.hover-video');
-            if (!video) return;
-            card.addEventListener('mouseenter', () => {
-                video.play().catch(() => {});
-            });
-            card.addEventListener('mouseleave', () => {
-                video.pause();
-                video.currentTime = 0;
-            });
-        });
-
-        // 6. Modal para Fotos e Vídeos com navegação por setas (Galeria)
         const modal = document.getElementById('media-modal');
-        const modalTitle = document.getElementById('modal-title');
         const modalContent = document.getElementById('modal-content');
         const closeModalBtn = document.getElementById('close-modal-btn');
         const prevMediaBtn = document.getElementById('prev-media-btn');
@@ -845,11 +719,17 @@
             nextMediaBtn.classList.toggle('hidden', !showArrows);
         }
 
+        function openImageModal(imgUrl) {
+            modalContent.innerHTML = `<img src="${imgUrl}" alt="JM Eventos" class="w-full max-h-[85vh] object-contain rounded-lg">`;
+            updateNavArrows();
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
         function navigateGallery(direction) {
             if (activeGalleryList.length <= 1) return;
             activeGalleryIndex = (activeGalleryIndex + direction + activeGalleryList.length) % activeGalleryList.length;
-            const item = activeGalleryList[activeGalleryIndex];
-            openMediaModal(item.dataset.title, item.dataset.videoUrl, item.dataset.img, true);
+            openImageModal(activeGalleryList[activeGalleryIndex].dataset.img);
         }
 
         closeModalBtn.addEventListener('click', closeModal);
@@ -871,44 +751,15 @@
             if (e.key === 'ArrowRight') navigateGallery(1);
         });
 
-        function openMediaModal(title, videoUrl, imgUrl, keepList = false) {
-            if (!keepList) {
-                activeGalleryList = [];
-                activeGalleryIndex = -1;
-            }
-            modalTitle.textContent = title;
-            if (videoUrl) {
-                modalContent.innerHTML = `
-                    <video controls autoplay class="w-full max-h-[75vh]" id="modal-video-player">
-                        <source src="${videoUrl}" type="video/mp4">
-                    </video>
-                `;
-                const player = document.getElementById('modal-video-player');
-                player.addEventListener('error', () => {
-                    modalContent.innerHTML = `
-                        <div class="p-10 text-center text-gray-300">
-                            <p class="text-lg font-semibold text-white mb-2">Vídeo não encontrado no preview</p>
-                            <p class="text-sm text-gray-400">Certifique-se de que o arquivo <code class="text-jm-cyan">${videoUrl}</code> está na pasta local ao lado do <code>index.html</code>.</p>
-                        </div>
-                    `;
-                });
-            } else {
-                modalContent.innerHTML = `<img src="${imgUrl}" alt="${title}" class="w-full max-h-[75vh] object-contain">`;
-            }
-            updateNavArrows();
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
-        }
-
         galleryItems.forEach(item => {
             item.addEventListener('click', () => {
-                activeGalleryList = Array.from(galleryItems).filter(el => !el.classList.contains('hidden'));
+                activeGalleryList = Array.from(galleryItems);
                 activeGalleryIndex = activeGalleryList.indexOf(item);
-                openMediaModal(item.dataset.title, item.dataset.videoUrl, item.dataset.img, true);
+                openImageModal(item.dataset.img);
             });
         });
 
-        // 7. Abas interativas de Equipamentos (pasta equipamentos/)
+        // 5. Abas interativas de Equipamentos (pasta equipamentos/)
         const equipamentosData = {
             caixa: {
                 title: 'Caixa de som',
@@ -1009,7 +860,7 @@
             });
         });
 
-        // 8. Formulário de Orçamento -> WhatsApp
+        // 6. Formulário de Orçamento -> WhatsApp
         document.getElementById('quote-form').addEventListener('submit', (e) => {
             e.preventDefault();
             const nome = document.getElementById('nome').value.trim();
