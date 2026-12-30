@@ -10,9 +10,9 @@ Este projeto foi criado com o objetivo de dar presença digital profissional ao 
 
 Tecnologias Utilizadas
 
-HTML5 — Estrutura semântica e meta tags de SEO / Open Graph.
+HTML5 — Estrutura semântica e meta tags de SEO .
 
-Tailwind CSS (via CDN) — Estilização moderna, responsiva e paleta personalizada da marca (#070709, #0f1218, #00d4ff, #008f95).
+Tailwind CSS (via CDN) — Estilização moderna, responsiva e paleta personalizada da marca.
 
 JavaScript (Vanilla) — Lógica do menu mobile, slideshow automático, abas interativas de equipamentos, modal da galeria, animações com
 Intersection Observer e integração do formulário com a API do WhatsApp.
